@@ -1,6 +1,7 @@
 import { routes } from '@/config/routes';
 import { DUMMY_ID } from '@/config/constants';
 import {
+<<<<<<< HEAD
   PiShoppingCartDuotone,
   PiHeadsetDuotone,
   PiPackageDuotone,
@@ -42,10 +43,14 @@ import {
   PiListNumbersDuotone,
   PiCoinDuotone,
   PiUserSquareDuotone,
+=======
+  PiPackageDuotone,
+>>>>>>> aya4-clean
 } from 'react-icons/pi';
 
 // Note: do not add href in the label object, it is rendering as label
 export const menuItems = [
+<<<<<<< HEAD
   // label start
   {
     name: 'Overview',
@@ -68,11 +73,17 @@ export const menuItems = [
     icon: <PiCurrencyCircleDollarDuotone />,
     badge: 'New',
   },
+=======
+  {
+    name: 'Overview',
+  },
+>>>>>>> aya4-clean
   {
     name: 'Logistics',
     href: routes.logistics.dashboard,
     icon: <PiPackageDuotone />,
   },
+<<<<<<< HEAD
   {
     name: 'E-Commerce',
     href: routes.eCommerce.dashboard,
@@ -207,6 +218,15 @@ export const menuItems = [
   },
   {
     name: 'Logistics',
+=======
+
+  {
+    name: 'Datas',
+  },
+  // label end
+  {
+    name: 'Surveys',
+>>>>>>> aya4-clean
     href: '#',
     icon: <PiPackageDuotone />,
     dropdownItems: [
@@ -236,6 +256,7 @@ export const menuItems = [
       },
     ],
   },
+<<<<<<< HEAD
   {
     name: 'File Manager',
     href: routes.file.manager,
@@ -536,4 +557,6 @@ export const menuItems = [
       },
     ],
   },
+=======
+>>>>>>> aya4-clean
 ];

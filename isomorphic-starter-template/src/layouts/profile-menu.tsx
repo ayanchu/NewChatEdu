@@ -3,11 +3,16 @@
 import { Title, Text, Avatar, Button, Popover } from "rizzui";
 import cn from "@/utils/class-names";
 import { routes } from "@/config/routes";
+<<<<<<< HEAD
 // import { signOut } from 'next-auth/react';
+=======
+import {signOut, useSession} from 'next-auth/react';
+>>>>>>> aya4-clean
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 
+<<<<<<< HEAD
 const menuItems = [
   {
     name: "My Profile",
@@ -37,6 +42,47 @@ function DropdownMenu() {
           </Title>
           <Text className="text-gray-600">flores@doe.io</Text>
         </div>
+=======
+function DropdownMenu({
+    locale,
+  }: {
+
+    locale?: string
+
+}) {
+  console.log(locale)
+
+  const menuItems = [
+    {
+      name: "My Profile",
+      href: `/${locale}/profile`,
+    },
+    // {
+    //   name: "Account Settings",
+    //   href: routes.forms.profileSettings,
+    // },
+    // {
+    //   name: "Activity Log",
+    //   href: "#",
+    // },
+  ];
+
+  const { data: session, status } = useSession();
+
+  const SignOut = () => {
+    try {
+      signOut({ redirect: false })
+      window.location.href = '/';
+    }catch (e) {
+      console.log(e)
+    }
+  }
+  return (
+    <div className="w-64 text-left rtl:text-right">
+      <div className="flex items-center border-b border-gray-300 px-6 pb-5 pt-6">
+
+        
+>>>>>>> aya4-clean
       </div>
       <div className="grid px-3.5 py-3.5 font-medium text-gray-700">
         {menuItems.map((item) => (
@@ -53,7 +99,11 @@ function DropdownMenu() {
         <Button
           className="h-auto w-full justify-start p-0 font-medium text-gray-700 outline-none focus-within:text-gray-600 hover:text-gray-900 focus-visible:ring-0"
           variant="text"
+<<<<<<< HEAD
           // onClick={() => signOut()}
+=======
+          onClick={() => SignOut()}
+>>>>>>> aya4-clean
         >
           Sign Out
         </Button>
@@ -66,14 +116,25 @@ export default function ProfileMenu({
   buttonClassName,
   avatarClassName,
   username = false,
+<<<<<<< HEAD
+=======
+  locale
+>>>>>>> aya4-clean
 }: {
   buttonClassName?: string;
   avatarClassName?: string;
   username?: boolean;
+<<<<<<< HEAD
 }) {
   const [isOpen, setIsOpen] = useState(false);
   const pathname = usePathname();
 
+=======
+  locale: string
+}) {
+  const [isOpen, setIsOpen] = useState(false);
+  const pathname = usePathname();
+>>>>>>> aya4-clean
   useEffect(() => {
     setIsOpen(false);
   }, [pathname]);
@@ -106,7 +167,11 @@ export default function ProfileMenu({
       </Popover.Trigger>
 
       <Popover.Content className="z-[9999] p-0 dark:bg-gray-100 [&>svg]:dark:fill-gray-100">
+<<<<<<< HEAD
         <DropdownMenu />
+=======
+        <DropdownMenu locale={locale}/>
+>>>>>>> aya4-clean
       </Popover.Content>
     </Popover>
   );

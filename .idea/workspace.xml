@@ -6,132 +6,7 @@
   <component name="ChangeListManager">
     <list default="true" id="5205a6a6-47f4-44c8-b416-a9530b0d0c58" name="Changes" comment="fix">
       <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/.env" beforeDir="false" afterPath="$PROJECT_DIR$/isomorphic-starter-template/.env" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/isomorphic-starter-template/README.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/build.sh" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/env.mjs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/messages/cn.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/messages/en.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/middleware.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/next-auth.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/next.config.js" beforeDir="false" afterPath="$PROJECT_DIR$/isomorphic-starter-template/next.config.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/isomorphic-starter-template/package-lock.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/isomorphic-starter-template/package.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/prisma/migrations/20240401145121_/migration.sql" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/prisma/migrations/20240503045748_report_generation/migration.sql" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/prisma/migrations/20240503051840_additional_fields_report/migration.sql" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/prisma/migrations/migration_lock.toml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/prisma/schema.prisma" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/prisma/seed.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/public/file/ChatIvy.pdf" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/public/imgLogo.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/public/imgLogotwo.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/public/logo-short.svg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/public/logo.svg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/public/logoanimate.gif" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/public/not-found.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/api.axios/api.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/app/[locale]/(hydrogin)/[id]/survey/page.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/app/[locale]/(hydrogin)/admin/[id]/page.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/app/[locale]/(hydrogin)/admin_survay/admin_survay.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/app/[locale]/(hydrogin)/profile/page.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/app/[locale]/(hydrogin)/report/page.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/app/[locale]/SessionWrapper.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/app/[locale]/auth/sign-in/page.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/app/[locale]/auth/sign-up/page.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/app/[locale]/favicon.ico" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/app/[locale]/fonts.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/app/[locale]/globals.css" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/app/[locale]/layout.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/app/[locale]/not-found.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/app/[locale]/page.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/app/[locale]/shared/admin/damin-survay/admin-survay-que.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/app/[locale]/shared/admin/damin-survay/admin-survay-topic.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/app/[locale]/shared/admin/damin-survay/admin-survey-survey.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/app/[locale]/shared/admin/damin-survay/damin-survay.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/app/[locale]/shared/admin/drawer-views/container.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/app/[locale]/shared/admin/drawer-views/use-drawer.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/app/[locale]/shared/form-survay.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/app/[locale]/shared/form-utilits.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/app/[locale]/shared/modal-views/container.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/app/[locale]/shared/modal-views/use-modal.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/app/[locale]/shared/modal/modal-option/modal-option.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/app/[locale]/shared/modal/modal-quetion/modal-quetion.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/app/[locale]/shared/profile-body/profile-body.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/app/[locale]/shared/profile-files/profile-files.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/app/[locale]/shared/profile-header/profile-header.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/app/[locale]/shared/profile-survey/profile-survey.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/app/[locale]/shared/quetion-comp/quetion-comp.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/app/[locale]/shared/radio/radio-type.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/app/[locale]/shared/tabs/tabs.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/app/api/admin/option/[id]/route.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/app/api/admin/option/route.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/app/api/admin/question/[id]/route.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/app/api/admin/question/route.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/app/api/admin/releatedTopic/[id]/route.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/app/api/admin/releatedTopic/route.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/app/api/admin/survey/route.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/app/api/ai2/route.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/app/api/auth/[...nextauth]/route.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/app/api/report/route.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/app/api/route.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/app/api/survey/all/route.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/app/api/survey/answer/input/route.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/app/api/survey/answer/multiple/route.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/app/api/survey/answer/route.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/app/api/survey/id/route.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/app/api/survey/releatedTopic/answer/route.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/app/api/survey/releatedTopic/route.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/app/api/survey/route.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/app/api/user/route.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/app/lib/auth.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/app/lib/db.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/app/lib/hook/storeHooks.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/app/lib/store/ReduxProvider.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/app/lib/store/features/admin-survay/AdminSlicer.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/app/lib/store/features/language/LanguageSlicer.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/app/lib/store/features/profile-slicer/ProfileSlicer.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/app/lib/store/store.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/components/icons/cog-solid.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/components/icons/dark-mode.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/components/icons/envato.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/components/icons/light-mode.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/components/icons/pdf-solif.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/components/loader/select-loader.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/components/logo.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/components/search/page-links.data.ts" beforeDir="false" afterPath="$PROJECT_DIR$/isomorphic-starter-template/src/components/search/page-links.data.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/components/settings/color-options.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/components/settings/drawer-block.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/components/settings/drawer-header.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/components/settings/i18n-options.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/components/settings/radio-box.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/components/settings/settings-button.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/components/settings/settings-drawer.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/components/settings/theme-switcher.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/components/theme-provider.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/isomorphic-starter-template/src/components/theme-provider.tsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/components/ui/form.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/components/ui/skeleton.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/config/messages.ts" beforeDir="false" afterPath="$PROJECT_DIR$/isomorphic-starter-template/src/config/messages.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/config/site.config.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/isomorphic-starter-template/src/config/site.config.tsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/hooks/use-layout.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/hooks/use-theme-color.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/i18n.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/layouts/beryllium-utils.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/layouts/hamburger-button.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/isomorphic-starter-template/src/layouts/hamburger-button.tsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/layouts/header-menu-right.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/isomorphic-starter-template/src/layouts/header-menu-right.tsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/layouts/hydrogen/beryllium-fixed-menu-items.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/layouts/hydrogen/header.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/isomorphic-starter-template/src/layouts/hydrogen/header.tsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/layouts/hydrogen/layout.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/isomorphic-starter-template/src/layouts/hydrogen/layout.tsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/layouts/hydrogen/menu-items.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/isomorphic-starter-template/src/layouts/hydrogen/menu-items.tsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/layouts/hydrogen/sidebar.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/isomorphic-starter-template/src/layouts/hydrogen/sidebar.tsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/layouts/profile-menu.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/isomorphic-starter-template/src/layouts/profile-menu.tsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/middleware.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/utils/openai.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/utils/update-theme-color.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/utils/validators/common.rules.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/utils/validators/login.schema.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/utils/validators/signup.schema.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/tsconfig.json" beforeDir="false" afterPath="$PROJECT_DIR$/isomorphic-starter-template/tsconfig.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/yarn.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/isomorphic-starter-template/src/utils/openai.ts" beforeDir="false" afterPath="$PROJECT_DIR$/isomorphic-starter-template/src/utils/openai.ts" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -210,20 +85,20 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;ts.external.directory.path&quot;: &quot;/Users/user/WebstormProjects/chatEduDeploy/isomorphic-starter-template/node_modules/typescript/lib&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "main",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "ts.external.directory.path": "/Users/user/WebstormProjects/chatEduDeploy/isomorphic-starter-template/node_modules/typescript/lib",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/isomorphic-starter-template/src/app/[locale]/(hydrogin)/admin/[id]" />
@@ -604,7 +479,7 @@
                   <entry key="branch">
                     <value>
                       <list>
-                        <option value="main" />
+                        <option value="ayafour" />
                       </list>
                     </value>
                   </entry>

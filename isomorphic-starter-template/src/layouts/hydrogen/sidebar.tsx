@@ -1,12 +1,18 @@
 "use client";
 
 import Link from "next/link";
+<<<<<<< HEAD
 import { Fragment } from "react";
 import { usePathname } from "next/navigation";
+=======
+import {Fragment, useEffect, useState} from "react";
+import {usePathname } from "next/navigation";
+>>>>>>> aya4-clean
 import { Title, Collapse } from "rizzui";
 import { cn } from "@/utils/class-names";
 import { PiCaretDownBold } from "react-icons/pi";
 import SimpleBar from "@/components/ui/simplebar";
+<<<<<<< HEAD
 import { menuItems } from "@/layouts/hydrogen/menu-items";
 
 export default function Sidebar({ className }: { className?: string }) {
@@ -15,6 +21,113 @@ export default function Sidebar({ className }: { className?: string }) {
     <aside
       className={cn(
         "fixed bottom-0 start-0 z-50 h-full w-[270px] border-e-2 border-gray-100 bg-white 2xl:w-72 dark:bg-gray-100/50",
+=======
+import Image from "next/image";
+import Logo from "../../../public/imgLogotwo.png"
+import {signOut, useSession} from "next-auth/react";
+import {
+  PiBriefcaseDuotone,
+  PiFolderUserDuotone,
+  PiSignOutBold
+} from 'react-icons/pi';
+import axios from "axios";
+import { apiService } from "@/api.axios/api";
+
+interface MenuItem {
+  name: string;
+  href?: string;
+  icon?: JSX.Element;
+  dropdownItems?: MenuItem[];
+  onClick?: () => void;
+}
+
+interface SurvayPropm{
+  survay_id: number,
+  name: string
+}
+
+export default function Sidebar(
+    {
+      className,
+      locale
+    }: {
+      className?: string;
+      locale:string
+    })
+{
+  const [authenticated, setAuthenticated] = useState<boolean | null>(null);
+  const [survayData, setSurvayData] = useState<SurvayPropm[]>([])
+  const { data: session, status } = useSession();
+
+  useEffect(() => {
+    const fetchAuthenticationStatus = async () => {
+      try {
+        const response = await fetch(`${apiService.defaults.baseURL}api`);
+        const data = await response.json();
+        setAuthenticated(data.authenticated);
+      } catch (error) {
+        console.error('Error fetching authentication status:', error);
+        setAuthenticated(false);
+      }
+    };
+    fetchAuthenticationStatus();
+  }, []);
+
+  useEffect(() => {
+    const data = async () => {
+      try {
+        const res = await axios.get(`${apiService?.defaults?.baseURL}api/survey/all`)
+        setSurvayData(res.data)
+      }catch (e) {
+        console.log(e)
+      }
+    }
+    data()
+  }, []);
+
+  const menuItems = (): MenuItem[] => {
+    if (authenticated === null || authenticated === false) {
+      return [
+        {
+          name: 'Overview',
+        },
+        {
+          name: 'Sign In',
+          href: `/${locale}/auth/sign-in`,
+          icon: <PiBriefcaseDuotone />,
+        },
+        {
+          name: 'Sign Up',
+          href: `/${locale}/auth/sign-up`,
+          icon: <PiBriefcaseDuotone />,
+        }
+
+      ];
+    } else {
+      return [
+        {
+          name: 'Overview',
+        },
+        ...survayData.map(el => ({
+          name: `${el.survay_id}/Survey`,
+          href: `/${locale}/${el.survay_id}/survey/`,
+          icon: <PiFolderUserDuotone/>,
+        })),
+        ...(session?.user?.role === 'admin' ? survayData.map(el => ({
+          name: `${el.survay_id}/SurveyAdmin`,
+          href: `/${locale}/admin/${el.survay_id}/`,
+          icon: <PiFolderUserDuotone/>,
+        })) : []),
+      ];
+    }
+  };
+  const pathname = usePathname();
+
+  return (
+    <aside
+      className={cn(
+        "fixed bottom-0 start-0 z-50 h-full w-[270px] border-e-2 border-gray-100 bg-gray 2xl:w-72 dark:bg-gray-100/50",
+>>>>>>> aya4-clean
         className
       )}
     >
@@ -24,13 +137,21 @@ export default function Sidebar({ className }: { className?: string }) {
           aria-label="Site Logo"
           className="text-gray-800 hover:text-gray-900"
         >
+<<<<<<< HEAD
           <Title>LOGO</Title>
+=======
+          <Image alt="logo-img" src={Logo} width={130}/>
+>>>>>>> aya4-clean
         </Link>
       </div>
 
       <SimpleBar className="h-[calc(100%-80px)]">
         <div className="mt-4 pb-3 3xl:mt-6">
+<<<<<<< HEAD
           {menuItems.map((item, index) => {
+=======
+          {menuItems().map((item, index) => {
+>>>>>>> aya4-clean
             const isActive = pathname === (item?.href as string);
             const pathnameExistInDropdowns: any = item?.dropdownItems?.filter(
               (dropdownItem) => dropdownItem.href === pathname
@@ -86,7 +207,11 @@ export default function Sidebar({ className }: { className?: string }) {
 
                           return (
                             <Link
+<<<<<<< HEAD
                               href={dropdownItem?.href}
+=======
+                              href={dropdownItem?.href || '#'}
+>>>>>>> aya4-clean
                               key={dropdownItem?.name + index}
                               className={cn(
                                 "mx-3.5 mb-0.5 flex items-center justify-between rounded-md px-3.5 py-2 font-medium capitalize last-of-type:mb-1 lg:last-of-type:mb-2 2xl:mx-5",
@@ -115,6 +240,10 @@ export default function Sidebar({ className }: { className?: string }) {
                     ) : (
                       <Link
                         href={item?.href}
+<<<<<<< HEAD
+=======
+                        locale="fr"
+>>>>>>> aya4-clean
                         className={cn(
                           "group relative mx-3 my-0.5 flex items-center justify-between rounded-md px-3 py-2 font-medium capitalize lg:my-1 2xl:mx-5 2xl:my-2",
                           isActive
@@ -140,6 +269,35 @@ export default function Sidebar({ className }: { className?: string }) {
                       </Link>
                     )}
                   </>
+<<<<<<< HEAD
+=======
+                ) : item?.onClick ? (
+                    <button
+                        onClick={item.onClick}
+                        className={cn(
+                            "group relative mx-3 my-0.5 flex items-center justify-between rounded-md px-3 py-2 font-medium capitalize lg:my-1 2xl:mx-5 2xl:my-2",
+                            isActive
+                                ? "before:top-2/5 text-primary before:absolute before:-start-3 before:block before:h-4/5 before:w-1 before:rounded-ee-md before:rounded-se-md before:bg-primary 2xl:before:-start-5"
+                                : "text-gray-700 transition-colors duration-200 hover:bg-gray-100 hover:text-gray-900 dark:text-gray-700/90"
+                        )}
+                    >
+                      <div className="flex items-center truncate">
+                        {item?.icon && (
+                            <span
+                                className={cn(
+                                    "me-2 inline-flex h-5 w-5 items-center justify-center rounded-md [&>svg]:h-[20px] [&>svg]:w-[20px]",
+                                    isActive
+                                        ? "text-primary"
+                                        : "text-gray-800 dark:text-gray-500 dark:group-hover:text-gray-700"
+                                )}
+                            >
+                              {item?.icon}
+                            </span>
+                        )}
+                        <span className="truncate">{item.name}</span>
+                      </div>
+                    </button>
+>>>>>>> aya4-clean
                 ) : (
                   <Title
                     as="h6"

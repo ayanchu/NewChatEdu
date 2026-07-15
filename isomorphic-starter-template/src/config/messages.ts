@@ -10,17 +10,28 @@ export const messages = {
   confirmPasswordRequired: 'Confirm Password is required',
   passwordsDidNotMatch: "Passwords don't match",
   nameIsRequired: 'Name is required',
+<<<<<<< HEAD
   firstNameRequired: 'First name is required',
   phoneNumberIsRequired: 'Phone Number is required',
   customerNameIsRequired: 'Customer name is required',
   lastNameRequired: 'Last name is required',
+=======
+  firstNameRequired: 'First user is required',
+  phoneNumberIsRequired: 'Phone Number is required',
+  customerNameIsRequired: 'Customer user is required',
+  lastNameRequired: 'Last user is required',
+>>>>>>> aya4-clean
   streetIsRequired: 'Street Address is required',
   emailIsRequired: 'Email address is required',
   invalidEmail: 'Invalid email address',
   roleIsRequired: 'Role is required',
   permissionIsRequired: 'Permission is required',
   teamIsRequired: 'New member must be assigned to a team',
+<<<<<<< HEAD
   productNameIsRequired: 'Product name is required',
+=======
+  productNameIsRequired: 'Product user is required',
+>>>>>>> aya4-clean
   productTypeIsRequired: 'Product type is required',
   priceIsRequired: 'Product price is required',
   retailPriceIsRequired: 'Retail price is required',
@@ -31,11 +42,19 @@ export const messages = {
   countryIsRequired: 'Country is required',
   addressLineOneRequired: 'Address line 1 is required',
   zipCodeRequired: 'ZIP code is required',
+<<<<<<< HEAD
   cardHolderNameIsRequired: 'Card holder name is required',
   cardNumberIsRequired: 'Card Number is required',
   cardExpireIsRequired: 'Expire Date is required',
   cvcNumberIsRequired: 'CVC Number is required',
   catNameIsRequired: 'Category name is required',
+=======
+  cardHolderNameIsRequired: 'Card holder user is required',
+  cardNumberIsRequired: 'Card Number is required',
+  cardExpireIsRequired: 'Expire Date is required',
+  cvcNumberIsRequired: 'CVC Number is required',
+  catNameIsRequired: 'Category user is required',
+>>>>>>> aya4-clean
   slugIsRequired: 'Slug is required',
   addressIsRequired: 'Address is required',
   createDateIsRequired: 'Create Date is required',
@@ -47,11 +66,16 @@ export const messages = {
   itemDescIsRequired: 'Item Description is required',
   itemQtyIsRequired: 'Item Quantity is required',
   itemPriceIsRequired: 'Item Price is required',
+<<<<<<< HEAD
   fullNameIsRequired: 'Full name is required',
+=======
+  fullNameIsRequired: 'Full user is required',
+>>>>>>> aya4-clean
   propertyTypeIsRequired: 'Property type is required',
   placeTypeIsRequired: 'Place type is required',
   amenitiesAreRequired: 'Amenities are required',
   thisFieldIsRequired: 'This Field is required',
+<<<<<<< HEAD
   propertyNameIsRequired: 'Property name is required',
   snippetNameIsRequired: 'Snippet name is required',
   snippetDirIsRequired: 'You must have to select a snippet folder',
@@ -59,6 +83,15 @@ export const messages = {
   templateDirIsRequired: 'You must have to select a template folder',
   folderNameIsRequired: 'Folder name is required',
   folderNameLengthMin: 'Folder name must be at least 3 letters',
+=======
+  propertyNameIsRequired: 'Property user is required',
+  snippetNameIsRequired: 'Snippet user is required',
+  snippetDirIsRequired: 'You must have to select a snippet folder',
+  templateNameIsRequired: 'Template user is required',
+  templateDirIsRequired: 'You must have to select a template folder',
+  folderNameIsRequired: 'Folder user is required',
+  folderNameLengthMin: 'Folder user must be at least 3 letters',
+>>>>>>> aya4-clean
   productColorRequired: 'Product Color is Required',
   productSizeRequired: 'Product Size is Required',
   descriptionIsRequired: 'Description is Required',
@@ -68,7 +101,11 @@ export const messages = {
   endDateIsRequired: 'End Date is required',
   endTimeIsRequired: 'End Time is required',
   roleNameIsRequired: 'Role Name is Required',
+<<<<<<< HEAD
   roleNameLengthMin: 'Role name must be at least 3 letters',
+=======
+  roleNameLengthMin: 'Role user must be at least 3 letters',
+>>>>>>> aya4-clean
   errorSendingEmail: 'Error sending email',
   emailSentSuccessfully: 'Your email has been sent successfully.',
 };

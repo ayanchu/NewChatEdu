@@ -3,7 +3,11 @@
 import {
   DrawerPlacements,
   useDrawer,
+<<<<<<< HEAD
 } from '@/app/shared/drawer-views/use-drawer';
+=======
+} from '@/app/[locale]/shared/admin/drawer-views/use-drawer';
+>>>>>>> aya4-clean
 import { ActionIcon } from 'rizzui';
 import cn from '@/utils/class-names';
 

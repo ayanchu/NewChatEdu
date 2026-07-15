@@ -155,7 +155,11 @@ export const pageLinks = [
     href: routes.widgets.charts,
   },
   // {
+<<<<<<< HEAD
   //   name: 'Banners',
+=======
+  //   user: 'Banners',
+>>>>>>> aya4-clean
   //   href: routes.widgets.banners,
   // },
   {
@@ -184,7 +188,11 @@ export const pageLinks = [
     href: routes.forms.newsletter,
   },
   // {
+<<<<<<< HEAD
   //   name: 'Multi Step',
+=======
+  //   user: 'Multi Step',
+>>>>>>> aya4-clean
   //   href: routes.forms.multiStep,
   // },
   {

@@ -4,10 +4,25 @@ import NotificationDropdown from "@/layouts/notification-dropdown";
 import ProfileMenu from "@/layouts/profile-menu";
 import RingBellSolidIcon from "@/components/icons/ring-bell-solid";
 import ChatSolidIcon from "@/components/icons/chat-solid";
+<<<<<<< HEAD
 
 export default function HeaderMenuRight() {
   return (
     <div className="ms-auto grid shrink-0 grid-cols-3 items-center gap-2 text-gray-700 xs:gap-3 xl:gap-4">
+=======
+import SettingsButton from '@/components/settings/settings-button';
+
+export default function HeaderMenuRight(
+    {
+
+        locale
+    }: {
+        locale:string
+    }
+) {
+  return (
+    <div className="ms-auto grid shrink-0 grid-cols-4 items-center gap-2 text-gray-700 xs:gap-3 xl:gap-4">
+>>>>>>> aya4-clean
       <MessagesDropdown>
         <ActionIcon
           aria-label="Messages"
@@ -39,7 +54,12 @@ export default function HeaderMenuRight() {
         </ActionIcon>
       </NotificationDropdown>
 
+<<<<<<< HEAD
       <ProfileMenu />
+=======
+      <SettingsButton />
+      <ProfileMenu locale={locale}/>
+>>>>>>> aya4-clean
     </div>
   );
 }
